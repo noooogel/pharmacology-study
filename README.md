@@ -1,2 +1,17 @@
-# pharmacology-study
-Pharmacology Learning Website
+# 药理学 90+ 学习终端
+
+在线入口：<https://noooogel.github.io/pharmacology-study/>
+
+本项目按学校《药理学大纲学习任务清单》（2022版，临床医学5+3）48章顺序整理。教材内容以《药理学》第4版（杨宝峰、陈建国）为依据，思维导图只作为辅助审计材料。
+
+## 源文件与构建
+
+完整源文件包：[`source/pharmacology-study-source.zip`](source/pharmacology-study-source.zip)。解压后运行 `python build.py` 即可生成单文件网站。GitHub Pages 自动部署也会先解压源文件包、运行构建脚本，再发布 `public/index.html`。
+
+## 当前内容
+
+- 第四章：保留此前已有讲解内容。
+- 第五章：已按大纲P4、教材目录原书PDF P17、教材印刷P56–68（原书PDF P87–99；拆分文件51–100内部P37–49）逐页核查，并审计《答案版》P5；已整理8项自查、15张背诵卡、12道选择题和4道主观题。
+- 其他章节目前仅保留大纲顺序索引，不代表已完成教材核查。
+
+学习进度保存在各自浏览器，可通过网站导出/导入功能迁移。历史发布入口文件保存在 `backups/`，不覆盖旧版。

@@ -15,12 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Restore source bundle
+        run: unzip -oq source/pharmacology-study-source.zip -d .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Build static study site
+        run: python build.py
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Prepare Pages artifact
+        run: mkdir -p public && cp index.html public/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: public
   deploy:
     environment:
       name: github-pages
