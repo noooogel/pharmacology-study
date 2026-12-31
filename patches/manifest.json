@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "05",
+      "title": "传出神经系统药理概论",
+      "file": "chapter-05.json",
+      "operation": "upsert",
+      "reason": "将已核查并上线的第五章 JSON 作为当前权威版本；若源代码归档中已有第五章则以此版本为准。"
+    }
+  ]
+}

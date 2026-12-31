@@ -1,0 +1,27 @@
+name: Validate Chapter Imports
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - 'patches/**'
+      - '.github/scripts/prepare_site.py'
+      - '.github/workflows/validate-import.yml'
+      - '.github/workflows/pages.yml'
+      - 'CHAPTER_IMPORT.md'
+      - 'README.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: chapter-import-validation
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate manifest, source boundaries, chapter JSON, and build
+        run: python .github/scripts/prepare_site.py

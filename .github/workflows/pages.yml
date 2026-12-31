@@ -2,6 +2,8 @@ name: Deploy Pharmacology Study Site
 on:
   push:
     branches: [main]
+    paths:
+      - 'deploy/DEPLOY_NOW'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,15 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Restore source bundle
-        run: tar -xJf source/pharmacology-study-source.tar.xz -C .
-      - name: Apply current Chapter 5 data
-        run: mkdir -p chapters && cp patches/chapter-05.json chapters/05.json
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
-      - name: Build static study site
-        run: python build.py
+          python-version: '3.12'
+      - name: Validate, merge chapter patches, and build site
+        run: python .github/scripts/prepare_site.py
       - uses: actions/configure-pages@v5
         with:
           enablement: true
