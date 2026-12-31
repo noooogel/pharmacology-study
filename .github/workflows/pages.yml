@@ -15,8 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Restore source bundle
+      - name: Restore base source bundle
         run: unzip -oq source/pharmacology-study-source.zip -d .
+      - name: Apply current Chapter 5 data
+        run: mkdir -p chapters && cp patches/chapter-05.json chapters/05.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
