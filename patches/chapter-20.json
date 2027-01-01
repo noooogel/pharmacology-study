@@ -12,7 +12,8 @@
     "另补教材": "第21章RAS P233–240（原264–271）；第22章利尿药 P241–251（原272–282），补足机理",
     "导图": "答案版P23 RAS、P24利尿药、P25抗高血压药，各四段",
     "逐页读取": "主章16页、补读19页，核对表23-1至23-4及图23-1至23-3，导图12段。",
-    "现代补证": "2025 AHA高血压指南 https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007；KDIGO 2024 CKD https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf；硝普钠 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=820eadcb-1230-4b17-a652-e69b52b3c12f；硝苯地平速释 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb493a3-b8f2-41a9-8ab2-550d97c4592a"
+    "现代补证": "2025 AHA高血压指南 https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007；KDIGO 2024 CKD https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf；硝普钠 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=820eadcb-1230-4b17-a652-e69b52b3c12f；硝苯地平速释 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb493a3-b8f2-41a9-8ab2-550d97c4592a",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "先想血压由泵（心排量）、管（外周阻力）、容量（钠水）共同决定：降压药分别减泵、松管、排水或截断RAS。五类按学校考试口径，现代初始治疗选择不等于所有药均等一线。以下是复习知识而非处方。",
   "provenanceNote": "按学校大纲星级整理，另列/应用不擅自升星；书页与导图均逐页核对。试题、口诀和解释为自编。仅供课程复习，历史适应证不作为现行临床指南，不自行用药。",
@@ -228,11 +229,11 @@
         },
         {
           "title": "联合机制",
-          "text": "合理互补如RAS阻断药+长效DHP CCB或噻嗪样药；不同机制可减少代偿。ACEI与ARB不作为常规搭配，β阻断与非DHP CCB合用可叠加心动过缓/传导阻滞风险。合并心衰/冠心病、蛋白尿CKD、哮喘、痛风、妊娠要分别考虑。"
+          "text": "合理互补如RAS阻断药+长效DHP CCB或噻嗪样药；不同机制可减少代偿。ACEI与ARB不作为常规搭配，β阻断与非DHP CCB合用可叠加心动过缓/传导阻滞风险。合并心衰/冠心病、蛋白尿CKD、哮喘、痛风、妊娠要分别考虑。\n课堂重点补充（老师课件第23章 PDF P61–62）：按课堂ABCD记忆：A＝ACEI/ARB，B＝β受体阻断药，C＝钙通道阻滞药，D＝噻嗪类利尿药。课件另列C+D、B+长效DHP CCB作为互补组合；B+非DHP CCB可叠加心脏抑制。A+B或B+D并非全部患者的绝对禁忌，需按合并指征区分。"
         },
         {
           "title": "考试口径",
-          "text": "学校五类记为利尿、ACEI、ARB、β阻断、CCB；现代指南通常优先噻嗪类/样、长效DHP、ACEI或ARB，β阻断多看合并指征。不能机械把导图轻中重选药、急症用药或旧固定目标作为处方。"
+          "text": "学校五类记为利尿、ACEI、ARB、β阻断、CCB；现代指南通常优先噻嗪类/样、长效DHP、ACEI或ARB，β阻断多看合并指征。不能机械把导图轻中重选药、急症用药或旧固定目标作为处方。\n课堂重点补充（老师课件第23章 PDF P19、25）：课程大纲仍按五种常考一线降压类别复习；新课件另列ARNI（血管紧张素受体脑啡肽酶抑制剂）为第六类补充了解，不改变原大纲星级。"
         },
         {
           "title": "速记",

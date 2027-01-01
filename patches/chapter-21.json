@@ -11,7 +11,8 @@
     "原PDF": "P299–319",
     "导图": "答案版P26治疗心力衰竭的药物，四段",
     "逐页读取": "21页；图24-1至24-4、表24-1至24-2、五道思考题；导图四段。",
-    "现代补证": "ACC 2024 HFrEF https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/03/06/19/22/2024-acc-expert-consensus-hfref；ARNI说明书 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f；地高辛Fab https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653；TRANSFORM-HF https://cdn.jamanetwork.com/article-minimal/2800428；ASCEND-HF https://www.nejm.org/doi/full/10.1056/NEJMoa1100171；2023房颤指南 https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/"
+    "现代补证": "ACC 2024 HFrEF https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/03/06/19/22/2024-acc-expert-consensus-hfref；ARNI说明书 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f；地高辛Fab https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653；TRANSFORM-HF https://cdn.jamanetwork.com/article-minimal/2800428；ASCEND-HF https://www.nejm.org/doi/full/10.1056/NEJMoa1100171；2023房颤指南 https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "心衰不只是心脏力气小，而是泵功能与神经内分泌失衡的恶性循环。短期增加心排量/排水不等于延长生存。重点：为何β阻断药慢性有效、强心苷的离子机制及中毒、RAAS/MRA与新四联。",
   "provenanceNote": "按学校大纲星级整理，另列/应用不擅自升星；书页与导图均逐页核对。试题、口诀和解释为自编。仅供课程复习，历史适应证不作为现行临床指南，不自行用药。",
@@ -204,7 +205,7 @@
         },
         {
           "title": "SGLT2",
-          "text": "达格列净/恩格列净：抑制近曲小管钠糖共转运，有排糖和一定排钠作用，心肾获益涉及多机制，不仅仅是降糖；适宜HF无论是否糖尿病均可获益。关注生殖道真菌感染、容量不足、酮症酸中毒风险；HFpEF/HFmrEF亦有证据。书中列膀胱癌等须按具体药现行说明书核对，不作为全类确定风险。"
+          "text": "达格列净/恩格列净：抑制近曲小管钠糖共转运，有排糖和一定排钠作用，心肾获益涉及多机制，不仅仅是降糖；适宜HF无论是否糖尿病均可获益。关注生殖道真菌感染、容量不足、酮症酸中毒风险；HFpEF/HFmrEF亦有证据。书中列膀胱癌等须按具体药现行说明书核对，不作为全类确定风险。\n课堂重点补充（老师课件第24章 PDF P13、74）：课件P13、74特别按射血分数分型强调SGLT2抑制药也涵盖HFmrEF（轻度降低）及HFpEF（保留）心衰；本章HFrEF新四联与这两类不能简单画等号。"
         },
         {
           "title": "sGC和If",

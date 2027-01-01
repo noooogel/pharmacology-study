@@ -7,6 +7,7 @@ on:
       - 'star-map/**'
       - 'overrides/template.html'
       - '.github/scripts/prepare_site.py'
+      - '.github/scripts/browser_smoke.py'
       - '.github/workflows/validate-import.yml'
       - '.github/workflows/pages.yml'
       - 'CHAPTER_IMPORT.md'
@@ -27,3 +28,9 @@ jobs:
           python-version: '3.12'
       - name: Validate manifest, source boundaries, chapter JSON, and build
         run: python .github/scripts/prepare_site.py
+      - name: Install browser testing dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Desktop and mobile browser acceptance
+        run: python .github/scripts/browser_smoke.py

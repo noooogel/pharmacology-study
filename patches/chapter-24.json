@@ -11,7 +11,8 @@
     "原PDF": "P349–363",
     "导图": "答案版P28第29章，四段，重点仅抗凝血药。",
     "逐页读取": "15页真实核对，图28-1至28-3、表28-1及28-2，三道章末题；答案版P28四段。",
-    "现代补证": "ASH HIT https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for；妊娠VTE https://ashpublications.org/bloodadvances/article/2/22/3317/16094/American-Society-of-Hematology-2018-guidelines-for；ACC出血逆转 https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/10/11/26/2020-acc-expert-consensus-decision-pathway-on-bleeding；阿加曲班 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0dedf95-8395-46bf-b94a-dcf2dd085942；氯吡格雷 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25ed3120-7960-4e87-8422-de5c2026062c；2023房颤 https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/"
+    "现代补证": "ASH HIT https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for；妊娠VTE https://ashpublications.org/bloodadvances/article/2/22/3317/16094/American-Society-of-Hematology-2018-guidelines-for；ACC出血逆转 https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/10/11/26/2020-acc-expert-consensus-decision-pathway-on-bleeding；阿加曲班 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0dedf95-8395-46bf-b94a-dcf2dd085942；氯吡格雷 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25ed3120-7960-4e87-8422-de5c2026062c；2023房颤 https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "把血栓分解为三件事：血小板先搭架，凝血酶造纤维蛋白网，纤溶酶拆网。抗血小板、抗凝、溶栓靶点不同；肝素和华法林是本科考试核心。贫血与造血部分按学校了解要求，不乱升星。",
   "provenanceNote": "学校大纲优先；自学不人为分星。解释、口诀和题目均自编。历史适应证不作为临床指南，不自行处方。",
@@ -105,7 +106,7 @@
         },
         {
           "title": "出血与逆转",
-          "text": "主要毒性出血，高度负电荷肝素可由带正电的鱼精蛋白中和，在医疗监护下评估逆转，过量鱼精蛋白也有凝血/过敏及低压风险。长期UFH可骨质疏松，偶过敏/高钾。用药期间注意合并NSAID、抗血小板等加重出血。"
+          "text": "主要毒性出血，高度负电荷肝素可由带正电的鱼精蛋白中和，在医疗监护下评估逆转，过量鱼精蛋白也有凝血/过敏及低压风险。长期UFH可骨质疏松，偶过敏/高钾。用药期间注意合并NSAID、抗血小板等加重出血。\n课堂重点补充（老师课件第29章 PDF P8、16、22）：普通肝素出血的课堂解救配对为鱼精蛋白静脉中和；低分子肝素逆转并不完全，尤其残余抗Xa活性。静脉给药由专业人员监护，具体药品及出血程度决定处理。"
         },
         {
           "title": "HIT重点",

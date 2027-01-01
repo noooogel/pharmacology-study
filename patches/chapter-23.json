@@ -11,7 +11,8 @@
     "原PDF": "P320–329",
     "导图": "答案版P27第28章抗心绞痛药，四段。",
     "逐页读取": "10页、图25-1/25-2、表25-1至25-3、章末2题；答案图四段。",
-    "现代补证": "2024 ESC慢性冠脉综合征 https://academic.oup.com/eurheartj/article/45/36/3415/7743115；2023 AHA/ACC CCD https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/07/17/19/06/2023-guideline-for-chronic-coronary-disease-gl-ccd；硝酸甘油 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=486f53ce-e3c6-48b0-a6ef-9d08cde387e3；ISDN https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d6164d7-3083-41c5-a6a6-7e144fe29f7d；ISMN https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=897a0327-25d4-4769-bd6a-0e674264017f；尼可地尔MHRA https://www.gov.uk/drug-safety-update/nicorandil-ikorel-now-second-line-treatment-for-angina-risk-of-ulcer-complications"
+    "现代补证": "2024 ESC慢性冠脉综合征 https://academic.oup.com/eurheartj/article/45/36/3415/7743115；2023 AHA/ACC CCD https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/07/17/19/06/2023-guideline-for-chronic-coronary-disease-gl-ccd；硝酸甘油 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=486f53ce-e3c6-48b0-a6ef-9d08cde387e3；ISDN https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d6164d7-3083-41c5-a6a6-7e144fe29f7d；ISMN https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=897a0327-25d4-4769-bd6a-0e674264017f；尼可地尔MHRA https://www.gov.uk/drug-safety-update/nicorandil-ikorel-now-second-line-treatment-for-angina-risk-of-ulcer-complications",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "掌握供氧与耗氧失衡即可推理三类药。稳定型主要减耗氧，冠脉痉挛型主要解除痉挛，不稳定型属急性冠脉综合征，不能当普通稳定胸痛处理。硝酸甘油降前负荷；β阻断减心率和收缩力；钙拮抗剂降后负荷、解痉。",
   "provenanceNote": "学校大纲优先；自学不人为分星。解释、口诀和题目均自编。历史适应证不作为临床指南，不自行处方。",
@@ -103,7 +104,7 @@
         },
         {
           "title": "给药区别",
-          "text": "硝酸甘油吞服首过效应强，口腔黏膜吸收快，教材舌下1–2min起效、维持20–30min（具体制剂不同），适合急性缓解；长效口服及经皮预防发作。硝酸异山梨酯（ISDN）口服有明显首过并产活性单硝酸酯；单硝酸异山梨酯（ISMN）无明显首过效应、作用较持久，口服预防而非急救。大纲另列后两种，正文没有独立完整药动对照，补现行说明书。"
+          "text": "硝酸甘油吞服首过效应强，口腔黏膜吸收快，教材舌下1–2min起效、维持20–30min（具体制剂不同），适合急性缓解；长效口服及经皮预防发作。硝酸异山梨酯（ISDN）口服有明显首过并产活性单硝酸酯；单硝酸异山梨酯（ISMN）无明显首过效应、作用较持久，口服预防而非急救。大纲另列后两种，正文没有独立完整药动对照，补现行说明书。\n课堂重点补充（老师课件第25章 PDF P48）：课堂四情境对照：急性发作→硝酸甘油舌下；劳力型稳定心绞痛的发作预防→β阻断药（按题干合并情况）；变异型→CCB；严重频繁发作的课件例→医院静脉硝酸甘油。最后两条是情境区别，不是四药可自行替换。"
         },
         {
           "title": "不良反应与耐受",
@@ -812,6 +813,18 @@
       ],
       "answer": 3,
       "explanation": "药物作用和结局不同。"
+    },
+    {
+      "id": "23-quiz-teacher-a11",
+      "question": "课堂四个心绞痛情境中，哪组配对正确？",
+      "options": [
+        "急性发作—口服长效单硝酸异山梨酯",
+        "预防劳力型稳定发作—β阻断药（条件限定）",
+        "变异型—普萘洛尔首选",
+        "严重频繁发作—自行静脉硝酸甘油"
+      ],
+      "answer": 1,
+      "explanation": "急性缓解为舌下硝酸甘油；变异型通常优先CCB。静脉途径是专业场景，不是自行急救。（老师课件第25章 PDF P48）"
     }
   ],
   "shortQuestions": [

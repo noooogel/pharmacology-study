@@ -11,7 +11,8 @@
     "原PDF": "P240–250，P251下一章",
     "导图": "答案版P21（题名第21章离子通道概论及钙通道阻滞剂），四段含两张比较表。",
     "逐页读取": "实读11页、图19-1、两道思考题；导图P21四段核对。",
-    "现代补证": "DailyMed维拉帕米 https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=18f6d349-8c5c-4443-ac65-16bf6619ecdc&type=display；硝苯地平速释 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb493a3-b8f2-41a9-8ab2-550d97c4592a；氨氯地平 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a2bba2d-9b7a-f43a-e063-6294a90af80e；尼莫地平 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f829de8b-fabd-4aec-ac8d-c9aaef7be55b；房颤指南 https://www.heart.org/en/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-AFIB/AFib-Month/joglaretal20232023areportofaccahaaccphrsguidelineforthediagnosisandmanagementofatrialfibrillation.pdf#page=63；克拉霉素队列 https://pubmed.ncbi.nlm.nih.gov/24346990/"
+    "现代补证": "DailyMed维拉帕米 https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=18f6d349-8c5c-4443-ac65-16bf6619ecdc&type=display；硝苯地平速释 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb493a3-b8f2-41a9-8ab2-550d97c4592a；氨氯地平 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a2bba2d-9b7a-f43a-e063-6294a90af80e；尼莫地平 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f829de8b-fabd-4aec-ac8d-c9aaef7be55b；房颤指南 https://www.heart.org/en/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-AFIB/AFib-Month/joglaretal20232023areportofaccahaaccphrsguidelineforthediagnosisandmanagementofatrialfibrillation.pdf#page=63；克拉霉素队列 https://pubmed.ncbi.nlm.nih.gov/24346990/",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "学习主线：通道像细胞膜的可调闸门；快Na⁺内流负责工作心肌0相，K⁺外流负责复极，L型Ca²⁺内流决定平台、收缩及结区传导。钙拮抗剂都是阻断Ca²⁺内流，但血管选择性和心脏抑制程度不同，决定药物应用和毒性。",
   "provenanceNote": "按学校大纲星级整理，另列/应用不擅自升星；书页与导图均逐页核对。试题、口诀和解释为自编。仅供课程复习，历史适应证不作为现行临床指南，不自行用药。",
@@ -162,7 +163,7 @@
         },
         {
           "title": "三类比较",
-          "text": "硝苯地平/氨氯地平/DHP：血管作用强于心脏，易反射性心率增加；维拉帕米：心脏尤其房室结影响强；地尔硫䓬：居中、兼顾血管与结区。三类在L型通道不同结合区域、状态与频率依赖不同；导图内外侧是简化模型。"
+          "text": "硝苯地平/氨氯地平/DHP：血管作用强于心脏，易反射性心率增加；维拉帕米：心脏尤其房室结影响强；地尔硫䓬：居中、兼顾血管与结区。三类在L型通道不同结合区域、状态与频率依赖不同；导图内外侧是简化模型。\n课堂重点补充（老师课件第19章 PDF P51–52）：老师的三类选择性速记：维拉帕米偏心脏、频率/使用依赖明显；地尔硫䓬居中，也有频率/使用依赖；二氢吡啶类（DHP）偏血管、电压依赖突出。这是相对特征，不代表某一药只作用于一种组织。"
         },
         {
           "title": "药动学",
@@ -514,6 +515,11 @@
       "id": "18-c40",
       "front": "速释硝苯地平能否用于快速急降压？",
       "back": "不可；严重低血压、缺血风险。"
+    },
+    {
+      "id": "18-card-teacher-a06",
+      "front": "维拉帕米、地尔硫䓬与DHP的依赖性和组织选择性如何比较？",
+      "back": "维拉帕米/地尔硫䓬：频率（使用）依赖较突出；DHP：电压依赖突出。组织偏向依次为心脏、居中、血管。（老师课件第19章 PDF P51–52）"
     }
   ],
   "quiz": [

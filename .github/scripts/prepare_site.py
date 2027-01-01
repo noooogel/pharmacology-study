@@ -424,7 +424,7 @@ def main() -> int:
     if override.is_file():
         if sha256_file(ROOT / "template.html") != "a552a280d65574ff2936ee55d01f029982920bc376af531c57840d3f9db8c1d9":
             fail("模板基线 SHA256 不匹配，拒绝覆盖")
-        if sha256_file(override) != "d7828c4bc1047cfdbf6a2305e096cd2de57f044a3a98d4778b9a41802eaa2136":
+        if sha256_file(override) != "d6ff6dcdf2e27c5ddf4b75a29c92b01104ecfa91f81f441e629bca27ba9f8564":
             fail("视觉模板 SHA256 不匹配，拒绝构建")
         shutil.copy2(override, ROOT / "template.html")
     results, preserved = import_patches(entries)

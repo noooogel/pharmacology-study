@@ -11,7 +11,8 @@
     "原PDF": "P272–282",
     "导图": "答案版P24利尿药，含生理分类、袢、噻嗪、低效、脱水及比较表。",
     "逐页读取": "第20章补读已逐页核对P241–251，本章重新核对脱水及临床选用P249–251、答案版P24，逐页记录见pageAudit。",
-    "现代补证": "KDIGO AKI 3.4 https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=50；甘露醇 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba7bf864-8a4d-4262-8fd1-00174fa2f9d1；托伐普坦 https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5526617c-c7b9-4556-886d-729bbabbc566；脑水肿 https://www.neurocriticalcare.org/Portals/0/Docs/Resources/Cook2020_Article_GuidelinesForTheAcuteTreatment.pdf"
+    "现代补证": "KDIGO AKI 3.4 https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=50；甘露醇 https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba7bf864-8a4d-4262-8fd1-00174fa2f9d1；托伐普坦 https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5526617c-c7b9-4556-886d-729bbabbc566；脑水肿 https://www.neurocriticalcare.org/Portals/0/Docs/Resources/Cook2020_Article_GuidelinesForTheAcuteTreatment.pdf",
+    "课堂补充核对": "2027-01-01：在原大纲和教材核查基础上补充老师课件明确考点。课件章号可能不同；正文中的 PDF P 为物理页，非教材印刷页。"
   },
   "overview": "记住肾小管的四个主要运输站：近曲回收最多，髓袢粗升支制造髓质浓度梯度，远曲回收盐，末端集合管精调钾和水。阻断哪一站，决定排什么、留什么及风险。脱水药另靠渗透压移动组织水，不等于单纯排盐。",
   "provenanceNote": "学校大纲优先；自学不人为分星。解释、口诀和题目均自编。历史适应证不作为临床指南，不自行处方。",
@@ -179,7 +180,7 @@
         },
         {
           "title": "适用与禁忌",
-          "text": "颅内压或眼压升高的特定情境，在专业监测下应用；无尿、严重低血容量、肺水肿/严重肺淤血、活动性颅内出血（开颅手术例外）等为说明书禁忌。可能导致心衰恶化、肾损伤、电解质和渗透压异常，外渗组织损伤，需监测。"
+          "text": "颅内压或眼压升高的特定情境，在专业监测下应用；无尿、严重低血容量、肺水肿/严重肺淤血、活动性颅内出血（开颅手术例外）等为说明书禁忌。可能导致心衰恶化、肾损伤、电解质和渗透压异常，外渗组织损伤，需监测。\n课堂重点补充（老师课件第22章 PDF P19、43）：老师将脑水肿/颅内压升高的特定脱水治疗情境配对甘露醇为首选。与呋塞米常考的心源性肺水肿区别记；病因和禁忌决定实际治疗，勿泛化为所有颅高压。"
         },
         {
           "title": "高渗葡萄糖与山梨醇",
@@ -453,6 +454,11 @@
       "id": "25-c38",
       "front": "保钾两支机制比较？",
       "back": "螺内酯拮抗MR，氨苯喋啶/阿米洛利阻断ENaC。"
+    },
+    {
+      "id": "25-card-teacher-a08",
+      "front": "心源性肺水肿与特定脑水肿/颅高压的课堂代表药分别是什么？",
+      "back": "呋塞米利尿减容量、减前负荷；甘露醇渗透性脱水。具体治疗均须结合病情和禁忌。（老师课件第22章 PDF P19、43）"
     }
   ],
   "quiz": [
