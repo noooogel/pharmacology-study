@@ -420,6 +420,13 @@ def main() -> int:
 
     entries = load_manifest()
     restore_source_bundle()
+    override = ROOT / "overrides" / "template.html"
+    if override.is_file():
+        if sha256_file(ROOT / "template.html") != "a552a280d65574ff2936ee55d01f029982920bc376af531c57840d3f9db8c1d9":
+            fail("模板基线 SHA256 不匹配，拒绝覆盖")
+        if sha256_file(override) != "c69900ff73df1ebce4b0b3099f222ecd7ac3ffebab0caf46fe83f5cd053b126f":
+            fail("视觉模板 SHA256 不匹配，拒绝构建")
+        shutil.copy2(override, ROOT / "template.html")
     results, preserved = import_patches(entries)
     html = build_site()
 

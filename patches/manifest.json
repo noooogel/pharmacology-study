@@ -2,11 +2,287 @@
   "schemaVersion": 1,
   "chapters": [
     {
+      "id": "01",
+      "title": "绪言",
+      "file": "chapter-01.json",
+      "operation": "add"
+    },
+    {
+      "id": "02",
+      "title": "药物效应动力学",
+      "file": "chapter-02.json",
+      "operation": "add"
+    },
+    {
+      "id": "03",
+      "title": "药物代谢动力学",
+      "file": "chapter-03.json",
+      "operation": "add"
+    },
+    {
       "id": "05",
       "title": "传出神经系统药理概论",
       "file": "chapter-05.json",
       "operation": "upsert",
       "reason": "将已核查并上线的第五章 JSON 作为当前权威版本；若源代码归档中已有第五章则以此版本为准。"
+    },
+    {
+      "id": "06",
+      "title": "拟副交感神经药",
+      "file": "chapter-06.json",
+      "operation": "add"
+    },
+    {
+      "id": "07",
+      "title": "胆碱受体阻断药",
+      "file": "chapter-07.json",
+      "operation": "add"
+    },
+    {
+      "id": "08",
+      "title": "肾上腺素受体激动药",
+      "file": "chapter-08.json",
+      "operation": "add"
+    },
+    {
+      "id": "09",
+      "title": "肾上腺素受体阻断药",
+      "file": "chapter-09.json",
+      "operation": "add"
+    },
+    {
+      "id": "10",
+      "title": "中枢神经系统药理学概论",
+      "file": "chapter-10.json",
+      "operation": "add"
+    },
+    {
+      "id": "11",
+      "title": "镇静催眠药和促觉醒药",
+      "file": "chapter-11.json",
+      "operation": "add"
+    },
+    {
+      "id": "12",
+      "title": "抗癫痫药和抗惊厥药",
+      "file": "chapter-12.json",
+      "operation": "add"
+    },
+    {
+      "id": "13",
+      "title": "抗帕金森病和治疗阿尔茨海默病药",
+      "file": "chapter-13.json",
+      "operation": "add"
+    },
+    {
+      "id": "14",
+      "title": "抗精神失常药",
+      "file": "chapter-14.json",
+      "operation": "add"
+    },
+    {
+      "id": "15",
+      "title": "镇痛药",
+      "file": "chapter-15.json",
+      "operation": "add"
+    },
+    {
+      "id": "16",
+      "title": "解热镇痛抗炎药",
+      "file": "chapter-16.json",
+      "operation": "add"
+    },
+    {
+      "id": "17",
+      "title": "麻醉药",
+      "file": "chapter-17.json",
+      "operation": "add"
+    },
+    {
+      "id": "18",
+      "title": "作用于心血管系统离子通道的药物",
+      "file": "chapter-18.json",
+      "operation": "add"
+    },
+    {
+      "id": "19",
+      "title": "抗心律失常药",
+      "file": "chapter-19.json",
+      "operation": "add"
+    },
+    {
+      "id": "20",
+      "title": "抗高血压药",
+      "file": "chapter-20.json",
+      "operation": "add"
+    },
+    {
+      "id": "21",
+      "title": "抗慢性充血性心力衰竭药",
+      "file": "chapter-21.json",
+      "operation": "add"
+    },
+    {
+      "id": "22",
+      "title": "抗动脉粥样硬化药",
+      "file": "chapter-22.json",
+      "operation": "add"
+    },
+    {
+      "id": "23",
+      "title": "抗心绞痛药",
+      "file": "chapter-23.json",
+      "operation": "add"
+    },
+    {
+      "id": "24",
+      "title": "影响血液及造血系统的药物",
+      "file": "chapter-24.json",
+      "operation": "add"
+    },
+    {
+      "id": "25",
+      "title": "利尿药与脱水药",
+      "file": "chapter-25.json",
+      "operation": "add"
+    },
+    {
+      "id": "26",
+      "title": "作用于呼吸系统药物",
+      "file": "chapter-26.json",
+      "operation": "add"
+    },
+    {
+      "id": "27",
+      "title": "抗消化性溃疡药及消化功能调节药",
+      "file": "chapter-27.json",
+      "operation": "add"
+    },
+    {
+      "id": "28",
+      "title": "作用于子宫平滑肌的药物",
+      "file": "chapter-28.json",
+      "operation": "add"
+    },
+    {
+      "id": "29",
+      "title": "影响自体活性物质的药物",
+      "file": "chapter-29.json",
+      "operation": "add"
+    },
+    {
+      "id": "30",
+      "title": "肾上腺皮质激素类药",
+      "file": "chapter-30.json",
+      "operation": "add"
+    },
+    {
+      "id": "31",
+      "title": "甲状腺激素及抗甲状腺药",
+      "file": "chapter-31.json",
+      "operation": "add"
+    },
+    {
+      "id": "32",
+      "title": "胰岛素及口服降血糖药",
+      "file": "chapter-32.json",
+      "operation": "add"
+    },
+    {
+      "id": "33",
+      "title": "性激素类药与避孕药",
+      "file": "chapter-33.json",
+      "operation": "add"
+    },
+    {
+      "id": "34",
+      "title": "治疗肌骨骼系统疾病药",
+      "file": "chapter-34.json",
+      "operation": "add"
+    },
+    {
+      "id": "35",
+      "title": "化学治疗药物概论",
+      "file": "chapter-35.json",
+      "operation": "add"
+    },
+    {
+      "id": "36",
+      "title": "β-内酰胺类抗生素",
+      "file": "chapter-36.json",
+      "operation": "add"
+    },
+    {
+      "id": "37",
+      "title": "氨基糖苷类及多黏菌素类抗生素",
+      "file": "chapter-37.json",
+      "operation": "add"
+    },
+    {
+      "id": "38",
+      "title": "大环内酯类、林可霉素类及万古霉素类抗生素",
+      "file": "chapter-38.json",
+      "operation": "add"
+    },
+    {
+      "id": "39",
+      "title": "四环素类及氯霉素",
+      "file": "chapter-39.json",
+      "operation": "add"
+    },
+    {
+      "id": "40",
+      "title": "人工合成抗菌药",
+      "file": "chapter-40.json",
+      "operation": "add"
+    },
+    {
+      "id": "41",
+      "title": "抗结核病药及抗麻风病药",
+      "file": "chapter-41.json",
+      "operation": "add"
+    },
+    {
+      "id": "42",
+      "title": "抗菌药物的合理应用",
+      "file": "chapter-42.json",
+      "operation": "add"
+    },
+    {
+      "id": "43",
+      "title": "抗病毒药",
+      "file": "chapter-43.json",
+      "operation": "add"
+    },
+    {
+      "id": "44",
+      "title": "抗真菌药",
+      "file": "chapter-44.json",
+      "operation": "add"
+    },
+    {
+      "id": "45",
+      "title": "抗寄生虫药",
+      "file": "chapter-45.json",
+      "operation": "add"
+    },
+    {
+      "id": "46",
+      "title": "抗恶性肿瘤药",
+      "file": "chapter-46.json",
+      "operation": "add"
+    },
+    {
+      "id": "47",
+      "title": "作用于免疫系统的药物",
+      "file": "chapter-47.json",
+      "operation": "add"
+    },
+    {
+      "id": "48",
+      "title": "基因治疗药物",
+      "file": "chapter-48.json",
+      "operation": "add"
     }
   ]
 }
