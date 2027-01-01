@@ -424,18 +424,26 @@ def main() -> int:
     if override.is_file():
         if sha256_file(ROOT / "template.html") != "a552a280d65574ff2936ee55d01f029982920bc376af531c57840d3f9db8c1d9":
             fail("模板基线 SHA256 不匹配，拒绝覆盖")
-        if sha256_file(override) != "0c04e1421daa2d0329503152f5cd0bafe14b2668ae99c7af08ce493ce1bbc75b":
+        if sha256_file(override) != "d7828c4bc1047cfdbf6a2305e096cd2de57f044a3a98d4778b9a41802eaa2136":
             fail("视觉模板 SHA256 不匹配，拒绝构建")
         shutil.copy2(override, ROOT / "template.html")
     results, preserved = import_patches(entries)
     html = build_site()
+    graph_dir = ROOT / "star-map"
+    for name in ("index.html", "graph-data.js", "syllabus-layout.js", "star-map.js"):
+        expected = graph_dir / name
+        if not expected.is_file():
+            fail(f"星图资源缺失：{name}")
+        if "libfile_" in expected.read_text(encoding="utf-8"):
+            fail("星图资源含私有文件引用")
+    print("  star map: required assets present; private source IDs excluded")
 
     print("Incremental import summary:")
     for chapter_id, result in sorted(results.items()):
         print(f"  chapter {chapter_id}: {result}")
     print(f"  preserved baseline chapter files: {len(preserved)}")
     print(f"  built index.html: {len(html.encode('utf-8'))} bytes")
-    print("  browser progress: app/runtime source unchanged; same-origin browser storage is not modified")
+    print("  browser progress: chapter data unchanged except approved patches; progress storage logic is preserved")
     print("  source boundary: original textbook/courseware files are excluded and forbidden in the source archive")
     return 0
 

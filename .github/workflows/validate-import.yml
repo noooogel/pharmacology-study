@@ -4,6 +4,8 @@ on:
     branches: ["**"]
     paths:
       - 'patches/**'
+      - 'star-map/**'
+      - 'overrides/template.html'
       - '.github/scripts/prepare_site.py'
       - '.github/workflows/validate-import.yml'
       - '.github/workflows/pages.yml'

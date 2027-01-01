@@ -26,7 +26,7 @@ jobs:
         with:
           enablement: true
       - name: Prepare Pages artifact
-        run: mkdir -p public && cp index.html public/index.html
+        run: mkdir -p public/star-map && cp index.html public/index.html && cp star-map/{index.html,graph-data.js,syllabus-layout.js,star-map.js} public/star-map/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
